@@ -1,90 +1,107 @@
-<!doctype html>
-<html lang="PT-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="./src/main.css" />
-    <title>Dev Jamilly: Portfolio</title>
-  </head>
-  <body>
-    <header class="container-head">
-      <div class="menu-hamburguer">
-        <button id="btn-menu" aria-label="abrir-menu">
-          <span class="linha"></span>
-          <span class="linha"></span>
-          <span class="linha"></span>
-        </button>
+<!DOCTYPE html>
+<html lang="pt-br">
 
-        <nav id="menu">
-          <button id="disable">X</button>
-          <ul>
-            <li><a href="#Home">Inicio</a></li>
-            <li><a href="#Sobre Mim">Sobre Mim</a></li>
-            <li><a href="#Project">Projetos</a></li>
-            <li><a href="#Tecnologias">Tecnologias</a></li>
-          </ul>
-        </nav>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="./src/main.css">
+  <script src="./src/main.js" async></script>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+    integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <title>Jamilly Dev</title>
+</head>
+
+<body>
+
+  <header class="head-content">
+    <div class="logo">
+      <i class="fa-solid fa-dragon"></i>
+      <p>Full Stack</p>
+    </div>
+
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#about">Sobre</a>
+      <a href="#contact">Contato</a>
+    </nav>
+
+    <button>Hire Me</button>
+  </header>
+
+  <div class="hero">
+    <div class="text">
+      <h1>Eu sou a <span>Jamilly</span></h1>
+      <div class="typing-container">
+        <span id="paragrafo"></span>
+        <span class="cursor">|</span>
       </div>
-    </header>
+    </div>
 
-    <main class="container-body">
-      <section class="hero">
-        <h2 class="sub">“ Hello And ”</h2>
-        <h1 class="title">Welcome</h1>
+    <div class="btns">
+      <a href="https://www.linkedin.com/in/jamillyds/" target="_blank">
+        <button class="btn">
+          <i class="fa-brands fa-linkedin"></i>
+          Linkedin
+        </button>
+      </a>
 
-        <div class="btn-links">
-          <a href="https://www.linkedin.com/in/jamillyds/"><button class="link">Linkedin</button></a>
-          <a href="https://github.com/JamillyDS"><button class="link">GitHub</button></a>
-        </div>
+      <a href="https://github.com/JamillyDS" target="_blank">
+        <button class="btn">
+          <i class="fa-brands fa-github"></i>
+          GitHub
+        </button>
+      </a>
+    </div>
+  </div>
 
-        <img src="#" alt="Imagem de fundo" />
-      </section>
+  <div class="linguagens">
+    <div class="linguagens-track" id="track">
+      <p class="lin"><i class="fa-solid fa-star"></i> HTML5</p>
+      <p class="lin"><i class="fa-solid fa-star"></i> CSS</p>
+      <p class="lin"><i class="fa-solid fa-star"></i> JavaScript</p>
+      <p class="lin"><i class="fa-solid fa-star"></i> Tailwind.CSS</p>
+      <p class="lin"><i class="fa-solid fa-star"></i> Node.js</p>
+      <p class="lin"><i class="fa-solid fa-star"></i> Python</p>
+      <p class="lin"><i class="fa-solid fa-star"></i> Php</p>
+      <p class="lin"><i class="fa-solid fa-star"></i> React.Js</p>
+      <p class="lin"><i class="fa-solid fa-star"></i> Vite</p>
+      <p class="lin"><i class="fa-solid fa-star"></i> MongoDB</p>
+      <p class="lin"><i class="fa-solid fa-star"></i> MySQL</p>
+    </div>
+  </div>
 
-      <!-- <div class="footer-hero"></div> -->
+  <main class="container-body">
 
-      <section class="content-about">
-        
-        <div class="bottom-background"></div>
-        
-        <div class="content">
+    <section class="content-about" id="about">
 
-          <h1>About Me</h1>
+      <div class="card-about">
+        <span class=""></span>
+        <p class="text">Desenvolvedora Front-end em evolução para Full-stack, formada em Desenvolvimento de Sistemas e
+          movida por tecnologia, inovação e jogos. Experiência prática na criação de um aplicativo mobile premiado em
+          uma startup acadêmica, conquistando vitórias em competições como o Desafio Etec e o Desafio Liga Jovem. Em
+          constante aprendizado com projetos práticos no GitHub, busco integrar uma equipe de desenvolvimento para gerar
+          impacto em produtos reais.</p>
 
-          <div class="description">
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla laboriosam modi facilis dignissimos, ea magni enim atque velit, iusto sunt iste, expedita eius quia. Numquam, sunt neque. Modi, magnam ullam.
-            </p>
-          </div>
+        <button id="cv" class="cv">Download CV
+          <i class="fa-solid fa-download"></i>
+        </button>
+      </div>
 
-          <div class="about-image">
-            <img src="minha-imagem" alt="Minha foto">
-          </div>
-        </div>
+      <div class="content-project">
+        <div class="cards-projetos"></div>
+      </div>
 
-      </section>
+    </section>
+  </main>
 
-      <section class="content-project">
-        <div class="texts-btns">
-          <h2>Projects</h2>
+  <footer class="container-cont" id="contact">
 
-          <div class="filtros">
-            <button class="btn">Front-End</button>
-            <button class="btn">Back-End</button>
-            <button class="btn">Full-Stack</button>
-          </div>
-        </div>
+  </footer>
 
-        <div class="grid-projeto"></div>
-      </section>
+</body>
 
-      <section class="content-tech">
-        <h2>Technologies</h2>
-        <div class="card-tech"></div>
-      </section>
-    </main>
-
-    <footer class="container-footer"></footer>
-
-    <script src="./src/main.js"></script>
-  </body>
 </html>
