@@ -38,3 +38,11 @@ function animarTexto() {
 
 // Iniciar a animação
 animarTexto();
+
+let projetos = [
+  {
+    titulo: "",
+    descricao: "",
+    imagem: "",
+  }
+]
