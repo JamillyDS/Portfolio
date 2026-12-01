@@ -1,5 +1,7 @@
 const paragrafoHero = document.getElementById("paragrafo");
 
+const containerProjetos = document.getElementById("cards-projetos");
+
 const frases = [
   "Desenvolvedora Front-End.",
   "Desenvolvedora Mobile.",
@@ -41,8 +43,29 @@ animarTexto();
 
 let projetos = [
   {
-    titulo: "",
-    descricao: "",
-    imagem: "",
-  }
-]
+    titulo: "Titulo 1",
+    descricao: "lorem",
+    imagem: "https://",
+    gitHub: "https://",
+  },
+  {
+    titulo: "Titulo 2",
+    descricao: "ipsum",
+    imagem: "https://",
+    gitHub: "https://",
+  },
+];
+
+document.querySelector("#lista-projetos").innerHTML = projetos
+  .map(
+    (p) => `
+    <a href="${p.gitHub}" target="_blank" class="card-link">
+      <div>
+        <img src="${p.imagem}" alt="${p.titulo}">
+        <h3>${p.titulo}</h3>
+        <p>${p.descricao}</p>
+      </div>
+    </a>
+  `,
+  )
+  .join("");

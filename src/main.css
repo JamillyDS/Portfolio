@@ -224,7 +224,7 @@ nav {
     & span {
       font-family: var(--fontPrincipal);
       font-size: 2rem;
-      color: #fedd16; 
+      color: #fedd16;
     }
 
     & .text {
@@ -251,6 +251,62 @@ nav {
       transform: scale(1.1);
       color: #04061b;
       background-color: #fedd16;
+      margin-left: 20px;
     }
+  }
+}
+
+.content-project {
+  width: 500px;
+}
+
+.card-link {
+  display: block; 
+  text-decoration: none; 
+  color: inherit; 
+  padding: 16px;
+  border-bottom: 3px solid transparent;
+  transition: all 0.6s ease;
+  color: var(--amareloVibrante);
+
+  & h3 {
+    font-family: var(--fontPrincipal);
+    letter-spacing: 1px;
+    font-size: 2rem;
+  }
+
+  & p {
+    font-family: var(--fontSecundaria);
+    font-size: 1.3rem;
+  }
+}
+
+.card-link:hover {
+  color: var(--roxo);
+  border-bottom: 3px solid var(--roxo); 
+}
+
+.container-cont {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  height: 20vh;
+  font-size: 2rem;
+  background-color: var(--branco);
+
+  & a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--preto);
+    font-weight: bold;
+    font-family: var(--fontSecundaria);
+    transition: 0.6s;
+  }
+
+  & a:hover {
+    color: var(--roxo);
+    border-bottom: solid 3px var(--roxo);
+    transform: scale(1.1);
   }
 }
