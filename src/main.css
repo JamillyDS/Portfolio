@@ -78,6 +78,7 @@ nav {
     border: var(--branco) 2px solid;
     border-radius: 30em;
     font-size: 1.2em;
+    cursor: pointer;
     transition: 0.6s;
   }
 
@@ -133,6 +134,7 @@ nav {
   padding: 0.3em;
   border-radius: 30em;
   font-family: var(--fontSecundaria);
+  cursor: pointer;
   transition: 0.3s;
 }
 
@@ -244,6 +246,7 @@ nav {
       border: none;
       border-radius: 20em;
       font-family: var(--fontSecundaria);
+      cursor: pointer;
       transition: 0.6s;
     }
 

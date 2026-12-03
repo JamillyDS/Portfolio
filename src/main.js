@@ -54,6 +54,12 @@ let projetos = [
     imagem: "https://",
     gitHub: "https://",
   },
+  {
+    titulo: "Titulo 3",
+    descricao: "ipsum",
+    imagem: "https://",
+    gitHub: "https://",
+  },
 ];
 
 document.querySelector("#lista-projetos").innerHTML = projetos
@@ -69,3 +75,9 @@ document.querySelector("#lista-projetos").innerHTML = projetos
   `,
   )
   .join("");
+
+const btnCV = document.getElementById("cv");
+
+btnCV.addEventListener("click", () => {
+  alert("Função Ainda em Produção 🥲")
+})
