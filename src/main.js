@@ -43,10 +43,10 @@ animarTexto();
 
 let projetos = [
   {
-    titulo: "Titulo 1",
-    descricao: "lorem",
-    imagem: "https://",
-    gitHub: "https://",
+    titulo: "Cake Universe Web Site",
+    descricao: "Site para divulgação de bolos para encomenda, projeto ficticio de desenvlvimento web.",
+    imagem: "../imgs/cakesUniverseProject1.png",
+    gitHub: "https://github.com/JamillyDS/cakeUniverse-web",
   },
   {
     titulo: "Titulo 2",
@@ -56,6 +56,24 @@ let projetos = [
   },
   {
     titulo: "Titulo 3",
+    descricao: "ipsum",
+    imagem: "https://",
+    gitHub: "https://",
+  },
+  {
+    titulo: "Titulo 4",
+    descricao: "ipsum",
+    imagem: "https://",
+    gitHub: "https://",
+  },
+  {
+    titulo: "Titulo 5",
+    descricao: "ipsum",
+    imagem: "https://",
+    gitHub: "https://",
+  },
+  {
+    titulo: "Titulo 6",
     descricao: "ipsum",
     imagem: "https://",
     gitHub: "https://",
