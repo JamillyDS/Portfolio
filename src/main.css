@@ -299,6 +299,8 @@ nav {
   background-color: var(--branco);
 
   & a {
+    display: flex;
+    align-items: center;
     & p {
       font-family: var(--fontSecundaria);
     }
